@@ -2,6 +2,14 @@
 
 用 pygame 手写的《植物大战僵尸》简化复刻：9×5 草地、向日葵产阳光、豌豆/寒冰射手打僵尸、坚果挡路、小推车保命、铲子铲植物。单文件主程序，素材就是 `assets/` 里那 19 张图。
 
+## 下载
+
+不想折腾 Python？直接下打包好的 exe，双击就玩：
+
+**[⬇ PlantsVsZombies-v1.0.0.exe](https://github.com/Samuel-ysr/plants-vs-zombies/releases/tag/v1.0.0)**（18 MB）
+
+> 第一次打开 Windows 可能提示「未知发布者」，点「更多信息 → 仍要运行」即可。
+
 ## 运行
 
 需要 Python 3.9+。
